@@ -3,87 +3,164 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 <title>タイヤと日常メンテナンスの基礎｜カー用品ナビ</title>
 <meta name="description" content="タイヤ管理の基礎を解説。空気圧のチェック方法と指定空気圧の確認場所、溝の深さとスリップサイン、ローテーションの目安、ひび割れ・製造年週の見方と交換時期の目安をまとめました。">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;}</style>
 </head>
-<body class="bg-[#EDF4FA] text-slate-800 antialiased">
+<body>
+<div class="progress" id="progress"></div>
 
-<header class="bg-white border-b border-sky-200 sticky top-0 z-40">
-  <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
-    <a href="index.html" class="font-bold text-lg text-slate-800">カー用品<span class="text-sky-600">ナビ</span></a>
-    <nav class="text-sm space-x-4">
-      <a href="index.html#articles" class="text-slate-600 hover:text-sky-700">記事一覧</a>
-      <a href="privacy.html" class="text-slate-600 hover:text-sky-700">運営者情報</a>
-    </nav>
-  </div>
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">カー用品<span class="accent">ナビ</span><small>CAR GOODS NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
+</div>
 </header>
 
-<main class="max-w-3xl mx-auto px-4 py-10">
-  <p class="text-xs font-bold text-sky-700 bg-sky-50 inline-block px-2 py-1 rounded">メンテナンス</p>
-  <h1 class="text-2xl sm:text-3xl font-bold mt-3 leading-snug">タイヤと日常メンテナンスの基礎｜空気圧・溝・ローテーション・交換時期の目安</h1>
+<main class="wrap-narrow">
+<nav class="crumbs">
+<a href="index.html">トップ</a><span class="sep">›</span><span>メンテナンス</span><span class="sep">›</span><span>タイヤと日常メンテナンスの基礎</span>
+</nav>
 
-  <div class="bg-white rounded-2xl border border-sky-200 p-6 mt-6 space-y-5 leading-relaxed text-[15px]">
-    <h2 class="font-bold text-lg border-l-4 border-[#123B63] pl-3">月1回の空気圧チェックが基本です</h2>
-    <p>タイヤの空気は、パンクしていなくても1か月に5〜10％程度ずつ自然に抜けていきます。空気圧が不足すると、燃費の悪化、偏摩耗（片減り）、走行安定性の低下につながり、高速走行ではバーストのリスクも高まります。逆に空気を入れすぎても、乗り心地の悪化や中央部分だけが減る偏摩耗の原因になります。</p>
-    <ul class="list-disc pl-6 space-y-1">
+<span class="kicker">メンテナンス</span>
+<h1 class="article-title">タイヤと日常メンテナンスの基礎｜空気圧・溝・ローテーション・交換時期の目安</h1>
+<p class="lede">タイヤ管理の基礎を解説。空気圧のチェック方法と指定空気圧の確認場所、溝の深さとスリップサイン、ローテーションの目安、ひび割れ・製造年週の見方と交換時期の目安をまとめました。</p>
+<div class="byline">
+<span class="who">カーライフラボ編集部</span>
+<span>公開：2026年11月30日</span>
+<span>読了目安：約3分</span>
+</div>
+
+<figure class="photo">
+<img src="https://images.pexels.com/photos/11794391/pexels-photo-11794391.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="泥道に停まる車のタイヤ">
+<figcaption>Photo: Connor Scott McManus / Pexels</figcaption>
+</figure>
+
+<nav class="toc">
+<p class="toc-title">目次</p>
+<ol>
+<li><a href="#s1">月1回の空気圧チェックが基本です</a></li>
+<li><a href="#s2">溝の深さとスリップサイン</a></li>
+<li><a href="#s3">ローテーションで摩耗を均一に</a></li>
+<li><a href="#s4">溝が残っていても「年数」で劣化します</a></li>
+<li><a href="#s5">チェックリスト</a></li>
+</ol>
+</nav>
+
+<div class="prose">
+
+<section id="s1">
+<h2><span class="no">01</span>月1回の空気圧チェックが基本です</h2>
+<p>タイヤの空気は、パンクしていなくても1か月に5〜10％程度ずつ自然に抜けていきます。空気圧が不足すると、燃費の悪化、偏摩耗（片減り）、走行安定性の低下につながり、高速走行ではバーストのリスクも高まります。逆に空気を入れすぎても、乗り心地の悪化や中央部分だけが減る偏摩耗の原因になります。</p>
+    <ul>
       <li>適正値は<strong>車両指定空気圧</strong>。運転席ドアの開口部や給油口のフタ裏などに貼られたラベルで確認できます（タイヤ側面の数値は最大空気圧で、指定値とは別です）</li>
       <li>チェックは走行前のタイヤが冷えた状態で行うのが基本です</li>
       <li>ガソリンスタンドやカー用品店で測定・補充できます。自分で管理するなら、エアゲージ（数千円程度まで）と電動エアコンプレッサー（数千円〜1万円前後が目安）があると便利です</li>
       <li>スペアタイヤ（応急用タイヤ）もあわせて確認しましょう</li>
     </ul>
+</section>
 
-    <h2 class="font-bold text-lg border-l-4 border-[#123B63] pl-3">溝の深さとスリップサイン</h2>
-    <p>タイヤの溝は、雨の日に路面の水をかき出してグリップを保つためのものです。法律（道路運送車両の保安基準）では、溝の深さが<strong>1.6mm</strong>未満のタイヤは使用できません。溝の中には、深さ1.6mmの位置に<strong>スリップサイン</strong>（盛り上がった部分）があり、タイヤ表面とスリップサインが同じ高さになったら交換の合図です。側面の「▲」マークの延長線上にスリップサインがあります。</p>
+<section id="s2">
+<h2><span class="no">02</span>溝の深さとスリップサイン</h2>
+<p>タイヤの溝は、雨の日に路面の水をかき出してグリップを保つためのものです。法律（道路運送車両の保安基準）では、溝の深さが<strong>1.6mm</strong>未満のタイヤは使用できません。溝の中には、深さ1.6mmの位置に<strong>スリップサイン</strong>（盛り上がった部分）があり、タイヤ表面とスリップサインが同じ高さになったら交換の合図です。側面の「▲」マークの延長線上にスリップサインがあります。</p>
     <p>ただし、1.6mmはあくまで法律の下限で、雨天時の性能は溝が浅くなるにつれて低下します。溝の深さが残り4mm程度になったら、交換を検討し始めるのが一般的な目安です。</p>
+</section>
 
-    <h2 class="font-bold text-lg border-l-4 border-[#123B63] pl-3">ローテーションで摩耗を均一に</h2>
-    <p>タイヤは装着位置によって減り方が違います。前輪駆動車では前輪が早く減り、後輪駆動車では後輪が減りやすくなります。<strong>ローテーション</strong>（装着位置の入れ替え）を走行5,000km程度を目安に行うと、4本の摩耗が均一に近づき、タイヤを長持ちさせやすくなります。ローテーションの方法は駆動方式やタイヤの回転方向指定の有無で異なります。スタッドレスタイヤへの履き替えのタイミングで一緒に行うと管理が楽です。作業は店舗に依頼でき、工賃は1回数千円程度が目安です（店舗により異なります）。</p>
+<figure class="photo mid">
+<img src="https://images.pexels.com/photos/2569797/pexels-photo-2569797.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="オフロード車のタイヤのクローズアップ">
+<figcaption>Photo: Matt Hardy / Pexels</figcaption>
+</figure>
 
-    <h2 class="font-bold text-lg border-l-4 border-[#123B63] pl-3">溝が残っていても「年数」で劣化します</h2>
-    <p>タイヤはゴム製品のため、走行距離が少なくても時間とともに硬化・劣化します。側面に細かいひび割れが出てきたら劣化のサインです。</p>
-    <ul class="list-disc pl-6 space-y-1">
+<section id="s3">
+<h2><span class="no">03</span>ローテーションで摩耗を均一に</h2>
+<p>タイヤは装着位置によって減り方が違います。前輪駆動車では前輪が早く減り、後輪駆動車では後輪が減りやすくなります。<strong>ローテーション</strong>（装着位置の入れ替え）を走行5,000km程度を目安に行うと、4本の摩耗が均一に近づき、タイヤを長持ちさせやすくなります。ローテーションの方法は駆動方式やタイヤの回転方向指定の有無で異なります。スタッドレスタイヤへの履き替えのタイミングで一緒に行うと管理が楽です。作業は店舗に依頼でき、工賃は1回数千円程度が目安です（店舗により異なります）。</p>
+</section>
+
+<div class="memo">
+<p class="memo-label">編集部のメモ</p>
+<p>タイヤは、車の部品の中で唯一路面に触れている部分です。だからこそ編集部は、専門的な整備の話より先に、月1回の空気圧チェックという誰でもできる習慣を記事の冒頭に置いています。小さな点検の積み重ねが安全につながります。</p>
+<p class="sign">─ カーライフラボ編集部</p>
+</div>
+
+<section id="s4">
+<h2><span class="no">04</span>溝が残っていても「年数」で劣化します</h2>
+<p>タイヤはゴム製品のため、走行距離が少なくても時間とともに硬化・劣化します。側面に細かいひび割れが出てきたら劣化のサインです。</p>
+    <ul>
       <li>製造時期はタイヤ側面の4桁の数字で確認できます（例：「2423」なら2023年の第24週に製造）</li>
       <li>使用開始から4〜5年程度が交換検討の目安とされることが多いですが、保管環境や使用状況で変わります。販売店やメーカーは、使用開始後5年を目安に点検し、製造から10年経過したタイヤは交換を推奨する案内をしています</li>
       <li>側面に膨らみ（ピンチカット）や深いキズがある場合は、溝や年数にかかわらず早めに点検・交換してください。バーストの前兆です</li>
     </ul>
     <p>交換費用は、タイヤのサイズやグレードで大きく変わります。軽自動車・コンパクトカー向けなら1本1万円前後から、ミニバンやSUV向けでは1本2万円以上になることもあり、工賃や廃タイヤ処理料が別途かかるのが一般的です。</p>
+</section>
 
-    <h2 class="font-bold text-lg border-l-4 border-[#123B63] pl-3">チェックリスト</h2>
-    <ul class="list-disc pl-6 space-y-1">
-      <li>月1回、車両指定空気圧に合わせてチェックしている</li>
-      <li>スリップサインが出ていないか、溝の深さを確認した</li>
-      <li>走行5,000kmを目安にローテーションを検討した</li>
-      <li>製造年週とひび割れ・キズの有無を確認した</li>
-      <li>不安がある場合は、走行前に販売店や整備工場で点検を受けた</li>
-    </ul>
-    <p class="text-sm text-slate-500">※本記事は一般的な目安の紹介です。タイヤの状態判断に迷う場合は、整備工場やタイヤ販売店など専門家に点検を依頼してください。</p>
-  </div>
-  <div class="bg-white rounded-2xl border border-stone-200 p-6 mt-6">
-    <h2 class="font-bold text-lg border-l-4 border-[#123B63] pl-3">関連記事</h2>
-    <ul class="mt-4 space-y-2 leading-relaxed">
-      <li><a href="senzai.html" class="text-slate-600 font-bold underline">洗車グッズの選び方｜シャンプーの種類、スポンジとクロス、コーティングの基礎</a></li>
-      <li><a href="childseat.html" class="text-slate-600 font-bold underline">チャイルドシートの選び方｜年齢・体格の目安と新安全基準R129、回転式と固定式の違い</a></li>
-      <li><a href="drareco.html" class="text-slate-600 font-bold underline">ドライブレコーダーの選び方｜前後カメラ・駐車監視・画質の見方を解説</a></li>
-      <li><a href="shunou.html" class="text-slate-600 font-bold underline">車内収納・掃除グッズの選び方｜シートポケット、ゴミ箱、車用掃除機</a></li>
-    </ul>
-  </div>
+<section id="s5">
+<h2><span class="no">05</span>チェックリスト</h2>
+<ul class="check"><li><input type="checkbox"><span class="tx">月1回、車両指定空気圧に合わせてチェックしている</span></li><li><input type="checkbox"><span class="tx">スリップサインが出ていないか、溝の深さを確認した</span></li><li><input type="checkbox"><span class="tx">走行5,000kmを目安にローテーションを検討した</span></li><li><input type="checkbox"><span class="tx">製造年週とひび割れ・キズの有無を確認した</span></li><li><input type="checkbox"><span class="tx">不安がある場合は、走行前に販売店や整備工場で点検を受けた</span></li></ul>
+    <p class="note">※本記事は一般的な目安の紹介です。タイヤの状態判断に迷う場合は、整備工場やタイヤ販売店など専門家に点検を依頼してください。</p>
+</section>
 
+</div>
 
-  <div class="mt-8 text-center">
-    <a href="index.html#articles" class="text-sky-700 font-bold underline">記事一覧に戻る</a>
-  </div>
+<div class="author-box">
+<div class="author-mark">車</div>
+<div>
+<h3>カーライフラボ編集部</h3>
+<p>一般のドライバーに向けて、カー用品の選び方と日常メンテナンスの基礎を編集しています。安全に関する情報はメーカーや公的機関の案内をもとに記載し、製品の適合や取り付けは車種ごとの確認が必要であることを前提に記事を作っています。</p>
+</div>
+</div>
+
+<nav class="prevnext">
+<a href="shunou.html"><span class="dir">← 前の記事</span><span class="ttl">車内収納・掃除グッズの選び方｜シートポケット、ゴミ箱、車用掃除機</span></a>
+<a href="senzai.html" class="next"><span class="dir">次の記事 →</span><span class="ttl">洗車グッズの選び方｜シャンプーの種類、スポンジとクロス、コーティングの基礎</span></a>
+</nav>
+
+<div class="related">
+<div class="related-head"><h2>関連記事</h2></div>
+<ul>
+<li><a href="senzai.html">洗車グッズの選び方｜シャンプーの種類、スポンジとクロス、コーティングの基礎<span class="arr">→</span></a></li>
+<li><a href="childseat.html">チャイルドシートの選び方｜年齢・体格の目安と新安全基準R129、回転式と固定式の違い<span class="arr">→</span></a></li>
+<li><a href="drareco.html">ドライブレコーダーの選び方｜前後カメラ・駐車監視・画質の見方を解説<span class="arr">→</span></a></li>
+<li><a href="shunou.html">車内収納・掃除グッズの選び方｜シートポケット、ゴミ箱、車用掃除機<span class="arr">→</span></a></li>
+</ul>
+</div>
 </main>
 
-<footer class="bg-white border-t border-sky-200">
-  <div class="max-w-4xl mx-auto px-4 py-6 text-center text-xs text-slate-500 space-y-2">
-    <p>本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
-    <p>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
-    <p><a href="privacy.html" class="underline">プライバシーポリシー・運営者情報</a></p>
-    <p>© カーライフラボ編集部</p>
-  </div>
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">カー用品<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© カーライフラボ編集部</p>
+</div>
 </footer>
 
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('ul.check li').forEach(function(li){
+    var box=li.querySelector('input[type="checkbox"]');
+    if(!box)return;
+    box.addEventListener('change',function(){li.classList.toggle('done',box.checked);});
+    li.addEventListener('click',function(e){if(e.target!==box){box.checked=!box.checked;li.classList.toggle('done',box.checked);}});
+  });
+})();
+</script>
 </body>
 </html>
