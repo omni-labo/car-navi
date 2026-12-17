@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>車の維持費シミュレーター｜税金・保険・車検・ガソリン代の年間と月額の目安｜カー用品ナビ</title>
+<meta name="description" content="車種区分と年間走行距離を入れるだけで、自動車税・重量税・自賠責保険・任意保険・車検・ガソリン代を合計した年間維持費と月額の目安を計算できる無料ツールです。">
+<link rel="canonical" href="https://omni-labo.github.io/car-navi/ijihi-sim.html">
+<meta property="og:title" content="車の維持費シミュレーター｜年間と月額の目安を無料計算">
+<meta property="og:description" content="車種区分と年間走行距離から、税金・保険・車検・ガソリン代の年間維持費と月額目安を計算します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://omni-labo.github.io/car-navi/ijihi-sim.html">
+<meta property="og:site_name" content="カー用品ナビ">
+<style>
+.sim-form{display:grid;gap:1rem;margin:1.5rem 0}
+.sim-form label{font-weight:700;display:block;margin-bottom:.3rem}
+.sim-form select,.sim-form input{width:100%;padding:.7rem;border:1px solid #ccc;border-radius:8px;font-size:1rem;box-sizing:border-box}
+.sim-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:640px){.sim-row{grid-template-columns:1fr}}
+.sim-result{background:#f7f5ef;border-radius:12px;padding:1.2rem;margin:1.5rem 0}
+.sim-result table{width:100%;border-collapse:collapse}
+.sim-result td,.sim-result th{padding:.5rem .3rem;border-bottom:1px solid #ddd;text-align:right}
+.sim-result td:first-child,.sim-result th:first-child{text-align:left}
+.sim-total{font-size:1.3rem;font-weight:900}
+.sim-note{font-size:.85rem;color:#555}
+</style>
+</head>
+<body>
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">カー用品<span class="accent">ナビ</span><small>CAR GOODS NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
+</div>
+</header>
+
+<main class="wrap-narrow">
+<nav class="crumbs">
+<a href="index.html">トップ</a><span class="sep">›</span><span>無料ツール</span><span class="sep">›</span><span>車の維持費シミュレーター</span>
+</nav>
+
+<span class="kicker">無料ツール</span>
+<h1 class="article-title">車の維持費シミュレーター｜税金・保険・車検・ガソリン代の年間と月額の目安</h1>
+<p class="lede">車種区分と年間走行距離を入れるだけで、1年あたりの維持費と月額換算の目安を計算します。入力内容はブラウザの中だけで計算され、送信されません。</p>
+<div class="byline">
+<span class="who">カーライフラボ編集部</span>
+<span>公開：2026年12月17日</span>
+</div>
+<p class="pr-note">※このページにはアフィリエイト広告（PR）が含まれます。</p>
+
+<div class="prose">
+<form class="sim-form" id="simForm">
+<div>
+<label for="carType">車種区分</label>
+<select id="carType">
+<option value="kei">軽自動車（自家用・乗用）</option>
+<option value="1000">普通車 1,000cc以下</option>
+<option value="1500" selected>普通車 1,001〜1,500cc</option>
+<option value="2000">普通車 1,501〜2,000cc</option>
+<option value="2500">普通車 2,001〜2,500cc</option>
+</select>
+</div>
+<div class="sim-row">
+<div>
+<label for="distance">年間走行距離（km）</label>
+<input type="number" id="distance" value="8000" min="0" step="500">
+</div>
+<div>
+<label for="nenpi">実燃費（km/L）</label>
+<input type="number" id="nenpi" value="15" min="1" step="0.5">
+</div>
+</div>
+<div class="sim-row">
+<div>
+<label for="gasPrice">ガソリン単価（円/L）</label>
+<input type="number" id="gasPrice" value="170" min="0" step="1">
+</div>
+<div>
+<label for="years">保有年数（年）</label>
+<input type="number" id="years" value="5" min="1" max="30" step="1">
+</div>
+</div>
+<div class="sim-row">
+<div>
+<label for="insurance">任意保険料（年額・円）</label>
+<input type="number" id="insurance" value="60000" min="0" step="1000">
+</div>
+<div>
+<label for="shakenCost">車検の整備・検査費用（2年分・円）</label>
+<input type="number" id="shakenCost" value="50000" min="0" step="1000">
+</div>
+</div>
+<div>
+<label for="parking">駐車場代（月額・円）</label>
+<input type="number" id="parking" value="0" min="0" step="1000">
+</div>
+</form>
+
+<div class="sim-result" id="result" aria-live="polite"></div>
+
+<section>
+<h2>計算の前提と出典</h2>
+<ul>
+<li><strong>自動車税・軽自動車税</strong>：2019年10月1日以降に初回新規登録した自家用乗用車の税額（1,000cc以下25,000円／1,500cc以下30,500円／2,000cc以下36,000円／2,500cc以下43,500円）と、2015年4月以降に初回検査を受けた軽自動車の年額10,800円を使っています。出典：総務省・東京都主税局の自動車税税額表。</li>
+<li><strong>自動車重量税</strong>：継続車検時2年分の税額を年あたりに換算しています（軽自動車6,600円／車両重量1.5トン以下24,600円／2トン以下32,800円、エコカー減税なし・初度登録13年未満）。普通車は排気量区分から車両重量を仮定しています（1,000cc以下は1トン以下16,400円、2,500cc以下は2トン以下）。出典：国土交通省「自動車重量税の税額表」。</li>
+<li><strong>自賠責保険料</strong>：2026年11月1日以降に保険期間が始まる24か月契約の保険料（自家用乗用自動車18,560円／軽自動車18,660円、沖縄県・離島を除く）を年あたりに換算しています。出典：損害保険料率算出機構の基準料率。</li>
+<li><strong>任意保険料・車検の整備費用・ガソリン単価・駐車場代</strong>：契約や地域で変わるため、入力欄の金額（初期値は入力例です）をそのまま使います。ご自身の金額に置き換えてください。</li>
+<li>エコカー減税・グリーン化特例・経年車の重課、タイヤやオイル交換などの消耗品費、高速道路料金は含みません。結果は目安であり、実際の請求額とは異なります。</li>
+</ul>
+<p>車検費用の内訳は<a href="shaken.html">車検の費用と準備</a>、燃費の見方は<a href="nenpi.html">ガソリンの給油と燃費の基礎</a>で解説しています。</p>
+</section>
+</div>
+
+<div class="related">
+<div class="related-head"><h2>関連記事</h2></div>
+<ul>
+<li><a href="shaken.html">車検の費用と準備｜内訳・必要書類・当日の流れと予約の目安<span class="arr">→</span></a></li>
+<li><a href="nenpi.html">ガソリンの給油と燃費の基礎｜燃費表示（WLTC）の読み方と給油の目安<span class="arr">→</span></a></li>
+<li><a href="tire.html">タイヤと日常メンテナンスの基礎｜空気圧・溝・ローテーション・交換時期の目安<span class="arr">→</span></a></li>
+</ul>
+</div>
+</main>
+
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">カー用品<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+<a href="policy.html">選定基準・編集ポリシー</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© カーライフラボ編集部</p>
+</div>
+</footer>
+
+<script>
+(function(){
+  // 税額・保険料は公的機関の公表値（出典はページ内「計算の前提と出典」参照）
+  var DATA = {
+    kei:  {tax:10800, weightTax2y:6600,  jibaiseki2y:18660},
+    1000: {tax:25000, weightTax2y:16400, jibaiseki2y:18560},
+    1500: {tax:30500, weightTax2y:24600, jibaiseki2y:18560},
+    2000: {tax:36000, weightTax2y:24600, jibaiseki2y:18560},
+    2500: {tax:43500, weightTax2y:32800, jibaiseki2y:18560}
+  };
+  var ids = ["carType","distance","nenpi","gasPrice","years","insurance","shakenCost","parking"];
+  function num(id){ var v = parseFloat(document.getElementById(id).value); return isNaN(v)||v<0 ? 0 : v; }
+  function yen(n){ return Math.round(n).toLocaleString("ja-JP") + "円"; }
+  function calc(){
+    var d = DATA[document.getElementById("carType").value];
+    var nenpi = num("nenpi") || 1;
+    var fuel = num("distance") / nenpi * num("gasPrice");
+    var rows = [
+      ["自動車税・軽自動車税（年額）", d.tax],
+      ["自動車重量税（年あたり換算）", d.weightTax2y/2],
+      ["自賠責保険料（年あたり換算）", d.jibaiseki2y/2],
+      ["任意保険料（入力値）", num("insurance")],
+      ["車検の整備・検査費用（年あたり換算）", num("shakenCost")/2],
+      ["ガソリン代", fuel],
+      ["駐車場代（年額）", num("parking")*12]
+    ];
+    var total = rows.reduce(function(s,r){return s+r[1];},0);
+    var years = Math.max(1, num("years"));
+    var html = "<table><tr><th>項目</th><th>年あたり</th></tr>";
+    rows.forEach(function(r){ html += "<tr><td>"+r[0]+"</td><td>"+yen(r[1])+"</td></tr>"; });
+    html += "</table>";
+    html += "<p class=\"sim-total\">年間維持費の目安：" + yen(total) + "</p>";
+    html += "<p>月額換算：" + yen(total/12) + " ／ " + years + "年間の合計目安：" + yen(total*years) + "</p>";
+    html += "<p class=\"sim-note\">※税金・自賠責は公表値、それ以外は入力値による目安です。前提は下の「計算の前提と出典」をご確認ください。</p>";
+    document.getElementById("result").innerHTML = html;
+  }
+  ids.forEach(function(id){
+    document.getElementById(id).addEventListener("input", calc);
+    document.getElementById(id).addEventListener("change", calc);
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
