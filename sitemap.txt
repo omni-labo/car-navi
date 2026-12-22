@@ -20,3 +20,4 @@ https://omni-labo.github.io/car-navi/policy.html
 https://omni-labo.github.io/car-navi/car-lease-sim.html
 https://omni-labo.github.io/car-navi/ijihi-sim.html
 https://omni-labo.github.io/car-navi/shaken-cost-sim.html
+https://omni-labo.github.io/car-navi/sell-car-march-31.html

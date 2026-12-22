@@ -1,36 +1,394 @@
-<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>カーリースと購入はどっちが安い？期間総額シミュレーション｜カー用品ナビ</title><meta name="description" content="車両価格・維持費・売却額とリース月額を入れるだけで、購入とカーリースの期間総額と月換算を比べられる試算ページです。">
-<link rel="stylesheet" href="style.css"><link rel="canonical" href="https://omni-labo.github.io/car-navi/car-lease-sim.html">
-<meta property="og:title" content="カーリースと購入はどっちが安い？期間総額シミュレーション｜カー用品ナビ"><meta property="og:description" content="車両価格・維持費・売却額とリース月額を入れるだけで、購入とカーリースの期間総額と月換算を比べられる試算ページです。"><meta property="og:type" content="article"><meta property="og:url" content="https://omni-labo.github.io/car-navi/car-lease-sim.html"><meta property="og:site_name" content="カー用品ナビ"><meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"カーリースと購入はどっちが安い？期間総額シミュレーション","description":"車両価格・維持費・売却額とリース月額を入れるだけで、購入とカーリースの期間総額と月換算を比べられる試算ページです。","author":{"@type":"Organization","name":"カーライフラボ編集部"},"publisher":{"@type":"Organization","name":"カー用品ナビ"},"mainEntityOfPage":"https://omni-labo.github.io/car-navi/car-lease-sim.html","datePublished":"2026-12-16","dateModified":"2026-12-16"}</script>
-<style>.sim{border:2px solid #ddd;border-radius:12px;padding:16px;margin:16px 0}.sim label{display:block;margin:10px 0 4px;font-weight:700}.sim input{width:100%;padding:10px;font-size:16px;box-sizing:border-box}.sim .out{font-size:20px;font-weight:900;margin-top:14px;line-height:1.6}table.cmp{width:100%;border-collapse:collapse;margin:12px 0}table.cmp th,table.cmp td{border:1px solid #ccc;padding:8px;text-align:left}a.cta{display:inline-block;margin:6px 6px 6px 0;padding:12px 18px;border:2px solid #333;border-radius:999px;font-weight:900;text-decoration:none}</style>
-</head><body><header class="site-head"><div class="site-head-in"><a href="index.html" class="logo">カー用品<span class="accent">ナビ</span><small>CAR LIFE LABO NAVI</small></a><nav class="site-nav"><a href="index.html#articles">記事一覧</a><a href="privacy.html">運営者情報</a></nav></div></header>
-<main class="wrap-narrow"><nav class="crumbs"><a href="index.html">トップ</a><span class="sep">›</span><span>カーリースと購入はどっちが安い？期間総額シミュレーション</span></nav>
-<h1 class="article-title">カーリースと購入はどっちが安い？期間総額シミュレーション</h1><p class="lede">車両価格・維持費・売却額とリース月額を入れるだけで、購入とカーリースの期間総額と月換算を比べられる試算ページです。</p>
-<div class="byline"><span class="who">カーライフラボ編集部</span><span>公開：2026年12月16日</span></div>
-<p><strong>PR</strong>：本ページには広告（アフィリエイトリンク）を含みます。料金・条件は変わるため、申込前に各公式ページで最新条件を確認してください。</p>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>カーリースと購入はどっちが安い？総額を無料シミュレーション｜カー用品ナビ</title>
+<meta name="description" content="車両価格・比較年数・リース月額・初期費用・終了時の売却額（残価）を入れると、購入とカーリースの期間総額と月額換算、差額を比べられる無料ツール。月額に含まれる範囲をそろえて計算する前提と注意点も解説します。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://omni-labo.github.io/car-navi/car-lease-sim.html">
+<meta property="og:title" content="カーリースと購入はどっちが安い？総額を無料シミュレーション｜カー用品ナビ">
+<meta property="og:description" content="車両価格・比較年数・リース月額・初期費用・終了時の売却額（残価）を入れると、購入とカーリースの期間総額と月額換算、差額を比べられる無料ツール。月額に含まれる範囲をそろえて計算する前提と注意点も解説します。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://omni-labo.github.io/car-navi/car-lease-sim.html">
+<meta property="og:site_name" content="カー用品ナビ">
+<meta property="og:image" content="https://images.pexels.com/photos/6603945/pexels-photo-6603945.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="カーリースと購入はどっちが安い？総額を無料シミュレーション｜カー用品ナビ">
+<meta name="twitter:description" content="車両価格・比較年数・リース月額・初期費用・終了時の売却額（残価）を入れると、購入とカーリースの期間総額と月額換算、差額を比べられる無料ツール。月額に含まれる範囲をそろえて計算する前提と注意点も解説します。">
+<meta name="twitter:image" content="https://images.pexels.com/photos/6603945/pexels-photo-6603945.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "カーリースと購入はどっちが安い？総額を無料シミュレーション",
+      "description": "車両価格・比較年数・リース月額・初期費用・終了時の売却額（残価）を入れると、購入とカーリースの期間総額と月額換算、差額を比べられる無料ツール。月額に含まれる範囲をそろえて計算する前提と注意点も解説します。",
+      "author": {"@type": "Organization", "name": "カーライフラボ編集部"},
+      "publisher": {"@type": "Organization", "name": "カー用品ナビ"},
+      "mainEntityOfPage": "https://omni-labo.github.io/car-navi/car-lease-sim.html",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "image": "https://images.pexels.com/photos/6603945/pexels-photo-6603945.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "購入とカーリースは、どちらが安いですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "車両価格・比較年数・金利・終了時の売却額、リース月額と月額に含まれる範囲で変わるため一概には言えません。このページでは、同じ年数・同じ費用範囲にそろえた期間総額と月額換算、差額を計算して比べます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "リース月額に含まれない費用はどう入れますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "任意保険やメンテナンスなど月額に含まれない費用は「月額に含まれない年間費用」に入れてください。購入側の年間維持費と範囲をそろえないと、含まれていない分だけリースが安く見えてしまいます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "入力した内容は送信されますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "入力内容はブラウザの中だけで計算され、送信・保存されません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "計算結果はそのまま契約判断にできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "入力値による目安です。実際の見積もり金額、走行距離の上限、中途解約や契約終了時の扱いを契約条件で確認したうえで判断してください。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+.sim-form{display:grid;gap:1rem;margin:1.5rem 0}
+.sim-form fieldset{border:1px solid #ccc;border-radius:12px;padding:1rem;display:grid;gap:1rem;margin:0}
+.sim-form legend{font-weight:900;padding:0 .4rem}
+.sim-form label{font-weight:700;display:block;margin-bottom:.3rem}
+.sim-form select,.sim-form input{width:100%;padding:.7rem;border:1px solid #ccc;border-radius:8px;font-size:1rem;box-sizing:border-box;background:#fff;color:#111}
+.sim-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:640px){.sim-row{grid-template-columns:1fr}}
+.sim-help{font-size:.85rem;color:#555;font-weight:400}
+.sim-result{background:#f7f5ef;border-radius:12px;padding:1.2rem;margin:1.5rem 0}
+.sim-result table{width:100%;border-collapse:collapse}
+.sim-result td,.sim-result th{padding:.5rem .3rem;border-bottom:1px solid #ddd;text-align:right}
+.sim-result td:first-child,.sim-result th:first-child{text-align:left}
+.sim-concl{font-size:1.2rem;font-weight:900;line-height:1.7}
+.sim-total{font-weight:900}
+.sim-note{font-size:.85rem;color:#555}
+.sim-warn{font-size:.9rem;font-weight:700}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">カー用品<span class="accent">ナビ</span><small>CAR GOODS NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
+</div>
+</header>
+
+<main class="wrap-narrow">
+<nav class="crumbs">
+<a href="index.html">トップ</a><span class="sep">›</span><span>無料ツール</span><span class="sep">›</span><span>購入vsカーリース総額シミュレーション</span>
+</nav>
+
+<span class="kicker">無料ツール</span>
+<h1 class="article-title">カーリースと購入はどっちが安い？期間総額シミュレーション</h1>
+<p class="lede"><strong>月額の見た目では決まりません。</strong>下の入力例（車両価格250万円・5年・リース月額37,000円）では、購入が約265.6万円、カーリースが262万円で差は約3.6万円しかありません。売却額や月額に含まれる範囲が少し変わるだけで逆転する水準です。手元の見積もり（車両価格・金利・リース月額と、月額に含まれる費用）を入れて、自分の条件で比べ直してください。</p>
+<div class="byline">
+<span class="who">カーライフラボ編集部</span>
+<span>公開：2026年12月21日</span>
+<span>読了目安：約5分</span>
+</div>
+<p class="pr-note">※このページにはアフィリエイト広告（PR）が含まれます。計算はこのページ内だけで行い、入力内容は送信・保存されません。</p>
+<nav class="toc">
+<p class="toc-title">目次</p>
+<ol>
+<li><a href="#tool">購入とカーリースの総額を計算する</a></li>
+<li><a href="#formula">計算式と前提</a></li>
+<li><a href="#check">比べる前にそろえる条件</a></li>
+<li><a href="#safety">注意書き（免責）</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+</nav>
+
 <div class="prose">
-<section><h2><span class="no">01</span>結論：月額ではなく「期間総額」で比べる</h2>
-<p>カーリースは初期費用を抑えやすい一方、契約期間・走行距離・中途解約・終了時の扱いで総額が変わります。購入は車両価格に税金・保険・車検・メンテナンスを足し、売却時の価値を引いて比べるのが基本です。下の試算に、検討中の車の見積額を入れてください。</p>
-<table class="cmp"><tr><th>比べ方</th><th>購入</th><th>カーリース</th></tr>
-<tr><th>初期費用</th><td>頭金・諸費用がまとまって必要</td><td>月額中心で抑えやすい</td></tr>
-<tr><th>所有</th><td>自分の車になる</td><td>契約終了時の返却・買取条件を確認</td></tr>
-<tr><th>注意点</th><td>車検・修理・売却価格の変動</td><td>走行距離超過・傷・中途解約の条件</td></tr></table>
-<p><a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BIOMT+DRS6NE+4T9A+5YJRM" rel="nofollow sponsored">オリコで乗ーるの内容を確認する（PR）</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIOMT+DRS6NE+4T9A+5YJRM" alt=""></p></section>
-<section><h2><span class="no">02</span>購入 vs リース 総額シミュレーション</h2>
-<div class="sim">
-<label>利用期間（年）</label><input id="y" type="number" value="5" min="1">
-<label>購入：車両価格＋諸費用（円）</label><input id="buy" type="number" value="2000000">
-<label>購入：期間中の税金・保険・車検・整備 合計（円）</label><input id="keep" type="number" value="600000">
-<label>購入：期間後の売却見込額（円）</label><input id="sell" type="number" value="700000">
-<label>リース：月額（円）</label><input id="lease" type="number" value="35000">
-<label>リース：月額に含まれない費用の期間合計（円）</label><input id="extra" type="number" value="200000">
-<div class="out" id="out"></div></div>
-<p>※金利・残価・走行距離超過料金・原状回復費用は含みません。見積書の条件をそのまま入力してください。</p></section>
-<section><h2><span class="no">03</span>申込前に確認すること</h2><ul>
-<li>月額に税金・保険・車検・メンテナンスのどこまで含まれるか</li><li>走行距離の上限と超過時の単価</li><li>中途解約できるか、解約金の計算方法</li><li>契約終了時に返却・買取・再リースのどれが選べるか</li></ul>
-<p>関連記事：<a href="shaken.html">車検の費用と準備</a>／<a href="nenpi.html">ガソリンの給油と燃費の基礎</a>／<a href="index.html">トップへ戻る</a></p>
-<p>出典：国土交通省 自動車関係税制・車検制度に関する公式案内、各社公式ページ（2026年12月16日確認）。税額・制度は車種・地域・時期で異なります。</p></section>
-<script>function f(){let y=+document.getElementById('y').value||0,b=(+buy.value||0)+(+keep.value||0)-(+sell.value||0),l=(+lease.value||0)*12*y+(+extra.value||0);out.innerHTML='購入の期間総額：'+b.toLocaleString()+'円（月換算 '+Math.round(b/(12*y)).toLocaleString()+'円）<br>リースの期間総額：'+l.toLocaleString()+'円（月換算 '+Math.round(l/(12*y)).toLocaleString()+'円）<br>差額：'+Math.abs(b-l).toLocaleString()+'円 '+(b<l?'購入が安い試算':l<b?'リースが安い試算':'同額');}document.querySelectorAll('input').forEach(e=>e.addEventListener('input',f));f();</script></div></main>
-<footer class="site-foot"><div class="foot-in"><p class="foot-note">カー用品ナビ（カーライフラボ編集部）｜本ページの試算は入力値による目安で、実際の請求額・契約条件を保証するものではありません。</p></div></footer>
-</body></html>
+<section id="tool">
+<h2><span class="no">01</span>購入とカーリースの総額を計算する</h2>
+<p>初期値は計算の流れを見るための<strong>入力例（目安）で、実在の車種・リースプランの価格ではありません</strong>。手元の見積もり金額に置き換えてください。燃料代や駐車場代など、どちらでも同じだけかかる費用は、両方に入れるか両方から外すかでそろえると差額に影響しません。</p>
+
+<form class="sim-form" id="simForm">
+<fieldset>
+<legend>共通</legend>
+<div class="sim-row">
+<div>
+<label for="years">比較する年数（年）</label>
+<input type="number" id="years" value="5" min="1" max="15" step="1">
+<span class="sim-help">購入のローン返済期間もこの年数として計算します。</span>
+</div>
+</div>
+</fieldset>
+
+<fieldset>
+<legend>購入する場合</legend>
+<div class="sim-row">
+<div>
+<label for="price">車両価格（諸費用込み・円）</label>
+<input type="number" id="price" value="2500000" min="0" step="10000">
+</div>
+<div>
+<label for="down">頭金（円）</label>
+<input type="number" id="down" value="500000" min="0" step="10000">
+<span class="sim-help">現金一括なら車両価格と同額、金利は0にしてください。</span>
+</div>
+</div>
+<div class="sim-row">
+<div>
+<label for="rate">ローン金利（年率・％）</label>
+<input type="number" id="rate" value="3" min="0" max="30" step="0.1">
+</div>
+<div>
+<label for="buyAnnual">年間維持費（円／年）</label>
+<input type="number" id="buyAnnual" value="180000" min="0" step="1000">
+<span class="sim-help">税金・任意保険・車検（年換算）など。リース月額に含まれる範囲とそろえてください。</span>
+</div>
+</div>
+<div>
+<label for="resale">終了時の売却額・下取り見込み（残価・円）</label>
+<input type="number" id="resale" value="900000" min="0" step="10000">
+<span class="sim-help">不確実な見込みです。0円や低めの金額でも試し、結果がどれだけ動くか確認してください。</span>
+</div>
+</fieldset>
+
+<fieldset>
+<legend>カーリースの場合</legend>
+<div class="sim-row">
+<div>
+<label for="leaseMonthly">リース月額（円／月）</label>
+<input type="number" id="leaseMonthly" value="37000" min="0" step="1000">
+</div>
+<div>
+<label for="leaseInitial">初期費用・頭金（円）</label>
+<input type="number" id="leaseInitial" value="0" min="0" step="10000">
+</div>
+</div>
+<div class="sim-row">
+<div>
+<label for="leaseBonus">ボーナス払い（年2回・1回分・円）</label>
+<input type="number" id="leaseBonus" value="0" min="0" step="10000">
+</div>
+<div>
+<label for="leaseAnnual">月額に含まれない年間費用（円／年）</label>
+<input type="number" id="leaseAnnual" value="80000" min="0" step="1000">
+<span class="sim-help">任意保険やメンテナンスなど、月額の範囲外で自分が払う分です。</span>
+</div>
+</div>
+<div>
+<label for="leaseEnd">終了時精算の見込み（円）</label>
+<input type="number" id="leaseEnd" value="0" min="0" step="10000">
+<span class="sim-help">残価精算や原状回復などで追加請求が見込まれる場合に入れてください。買取額は含みません。</span>
+</div>
+</fieldset>
+</form>
+<noscript><p class="sim-note">この計算ツールはJavaScriptが必要です。有効にしてから入力してください。</p></noscript>
+
+<div class="sim-result" id="result" aria-live="polite"></div>
+<p>計算に使う実際のリース月額がまだ手元にない場合は、見積もりの月額と「月額に含まれる範囲」を確認してから入力すると、机上の例ではなく自分の条件で比べられます（PR）。</p>
+<p style="text-align:center;margin:16px 0 4px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BIOMT+DRS6NE+4T9A+5YJRM" rel="nofollow sponsored">実際のリース月額と含まれる範囲を確認する（PR）</a></p>
+</section>
+
+<section id="formula">
+<h2><span class="no">02</span>計算式と前提</h2>
+<ul>
+<li><strong>購入の期間総額</strong>＝頭金＋ローン返済総額＋年間維持費×年数−終了時の売却額。ローンは「車両価格−頭金」を元本とし、比較年数と同じ期間で毎月均等返済する前提です。ローン手数料や繰上返済は含みません。</li>
+<li><strong>カーリースの期間総額</strong>＝初期費用＋月額×月数＋ボーナス払い×年2回×年数＋月額に含まれない年間費用×年数＋終了時精算の見込み。終了時に車を買い取る場合の買取額は含めていないため、買取を前提にする場合はその金額と、買い取った車の価値を別に考えてください。</li>
+<li><strong>月額換算</strong>は期間総額を月数で割ったものです。購入側は売却額を差し引いた後の換算なので、毎月の実際の支払額とは異なります。</li>
+<li><strong>同額になるリース月額</strong>は、他の入力を固定したまま購入と同額になる月額の目安です。見積もり月額がこれより低ければ、その入力条件ではリースの総額が下回ります。</li>
+<li>税金・保険料・車検費用の内訳は<a href="ijihi-sim.html">車の維持費シミュレーター</a>と<a href="shaken-cost-sim.html">車検費用の目安計算</a>で、年額の見当を付けてから入れるとそろえやすくなります。</li>
+</ul>
+</section>
+
+<section id="check">
+<h2><span class="no">03</span>比べる前にそろえる条件</h2>
+<p>総額の差は、条件のそろえ方で簡単に逆転します。見積もりを見るときは次の点を確認してください。</p>
+<ul>
+<li><strong>月額に含まれる範囲</strong>：自動車税・重量税・自賠責保険・車検・定期点検・消耗品・任意保険のどこまでが含まれるか。含まれない分は「月額に含まれない年間費用」に入れないと、リースだけが安く見えます。</li>
+<li><strong>走行距離の上限</strong>：月・年あたりの上限と、超過した場合の精算方法。普段の走行距離で収まるか確認してください。</li>
+<li><strong>契約終了時の扱い</strong>：返却・買取・乗り換えのどれが選べるか、残価の精算がある方式か、傷や汚れの原状回復はどこまで請求されるか。</li>
+<li><strong>中途解約</strong>：途中で解約できるか、解約金はどう計算されるか。生活や仕事の変化で車が不要になる可能性も含めて考えてください。</li>
+<li><strong>購入側の売却額</strong>：終了時の売却額は相場と車の状態で変わる見込みにすぎません。低めの金額でも計算し、結論が変わらないか確かめるのが安全です。</li>
+<li><strong>長く乗る場合</strong>：購入はローン完済後も乗り続けられます。この計算は入力した年数で区切るため、それより長く乗る前提なら年数を延ばして比べ直してください。</li>
+</ul>
+<p>車検の内訳は<a href="shaken.html">車検の費用と準備</a>、燃費の見方は<a href="nenpi.html">ガソリンの給油と燃費の基礎</a>でも解説しています。</p>
+<p>上の条件（走行距離の上限・中途解約・終了時の扱い）は、見積もりの段階で確認しておく項目です。申し込み前に公式の案内でご確認ください（PR）。</p>
+<p style="text-align:center;margin:16px 0 4px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BIOMT+DRS6NE+4T9A+5YJRM" rel="nofollow sponsored">オリコで乗ーるの内容を確認する（PR）</a></p>
+</section>
+
+<section id="safety">
+<h2><span class="no">04</span>注意書き（免責）</h2>
+<ul>
+<li><strong>この計算は入力値による目安です。</strong>初期値は実在の車種・プランの価格ではなく、特定の契約が安いことを示すものではありません。実際の金額は見積もりと契約条件で確認してください。</li>
+<li>金利・手数料・税制・保険料は契約や時期で変わります。売却額や終了時精算は見込みであり、結果を保証するものではありません。</li>
+<li>総額が近い場合は、金額以外の条件（走行距離、中途解約、終了時の扱い、車を所有したいかどうか）で選ぶほうが後悔しにくくなります。</li>
+</ul>
+</section>
+
+<section id="faq">
+<h2><span class="no">05</span>よくある質問</h2>
+<h3>Q. 購入とカーリースは、どちらが安いですか？</h3>
+<p>車両価格・比較年数・金利・終了時の売却額、リース月額と月額に含まれる範囲で変わるため一概には言えません。このページでは、同じ年数・同じ費用範囲にそろえた期間総額と月額換算、差額を計算して比べます。</p>
+<h3>Q. リース月額に含まれない費用はどう入れますか？</h3>
+<p>任意保険やメンテナンスなど月額に含まれない費用は「月額に含まれない年間費用」に入れてください。購入側の年間維持費と範囲をそろえないと、含まれていない分だけリースが安く見えてしまいます。</p>
+<h3>Q. 入力した内容は送信されますか？</h3>
+<p>入力内容はブラウザの中だけで計算され、送信・保存されません。</p>
+<h3>Q. 計算結果はそのまま契約判断にできますか？</h3>
+<p>入力値による目安です。実際の見積もり金額、走行距離の上限、中途解約や契約終了時の扱いを契約条件で確認したうえで判断してください。</p>
+</section>
+</div>
+
+<p>車を持つ費用を比べる前に、まだ免許がない人は取得にかかる費用と期間も予算に入れておく必要があります。合宿と通学で料金が逆転する時期は、<a href="gasshuku.html">合宿免許は通学より安い・早い？</a>で確認してください。</p><!-- night-link-fix2:car-navi/gasshuku.html -->
+
+<div class="author-box">
+<div class="author-mark">車</div>
+<div>
+<h3>カーライフラボ編集部</h3>
+<p>一般のドライバーに向けて、カー用品の選び方と日常メンテナンスの基礎を編集しています。安全に関する情報はメーカーや公的機関の案内をもとに記載し、製品の適合や取り付けは車種ごとの確認が必要であることを前提に記事を作っています。</p>
+</div>
+</div>
+
+<div class="related">
+<div class="related-head"><h2>関連記事</h2></div>
+<ul>
+<li><a href="ijihi-sim.html">車の維持費シミュレーター｜税金・保険・車検・ガソリン代の年間と月額の目安<span class="arr">→</span></a></li>
+<li><a href="shaken-cost-sim.html">車検費用の目安を無料計算｜重量税・自賠責・整備費用の内訳と総額<span class="arr">→</span></a></li>
+<li><a href="shaken.html">車検の費用と準備｜内訳・必要書類・当日の流れと予約の目安<span class="arr">→</span></a></li>
+<li><a href="nenpi.html">ガソリンの給油と燃費の基礎｜燃費表示（WLTC）の読み方と給油の目安<span class="arr">→</span></a></li>
+</ul>
+</div>
+</main>
+
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">カー用品<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+<a href="policy.html">選定基準・編集ポリシー</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© カーライフラボ編集部</p>
+</div>
+</footer>
+
+<script>
+(function(){
+  var ids = ["years","price","down","rate","buyAnnual","resale",
+             "leaseMonthly","leaseInitial","leaseBonus","leaseAnnual","leaseEnd"];
+  function num(id){
+    var v = parseFloat(document.getElementById(id).value);
+    return isFinite(v) && v > 0 ? v : 0;
+  }
+  function yen(n){ return Math.round(n).toLocaleString("ja-JP") + "円"; }
+  function calc(){
+    var years = Math.min(15, Math.max(1, Math.round(num("years") || 1)));
+    var months = years * 12;
+    var price = num("price"), down = num("down"), resale = num("resale");
+    var warnings = [];
+    if (down > price) warnings.push("頭金が車両価格を超えています。入力を確認してください（ローン元本は0円として計算しています）。");
+    if (resale > price && price > 0) warnings.push("終了時の売却額が車両価格を超えています。見込みとして妥当か確認してください。");
+
+    // 購入：頭金＋ローン返済総額＋維持費－売却額
+    var principal = Math.max(price - down, 0);
+    var monthlyRate = num("rate") / 100 / 12;
+    var loanMonthly = 0;
+    if (principal > 0) {
+      loanMonthly = monthlyRate > 0
+        ? principal * monthlyRate / (1 - Math.pow(1 + monthlyRate, -months))
+        : principal / months;
+    }
+    var loanTotal = loanMonthly * months;
+    var buyMaint = num("buyAnnual") * years;
+    var buyTotal = down + loanTotal + buyMaint - resale;
+
+    // カーリース：初期費用＋月額＋ボーナス払い＋範囲外費用＋終了時精算
+    var leaseMonthlyTotal = num("leaseMonthly") * months;
+    var leaseBonusTotal = num("leaseBonus") * 2 * years;
+    var leaseAnnualTotal = num("leaseAnnual") * years;
+    var leaseNonMonthly = num("leaseInitial") + leaseBonusTotal + leaseAnnualTotal + num("leaseEnd");
+    var leaseTotal = leaseNonMonthly + leaseMonthlyTotal;
+
+    var diff = Math.abs(buyTotal - leaseTotal);
+    var concl;
+    if (diff < Math.max(buyTotal, leaseTotal) * 0.01) {
+      concl = "結論：この入力条件では、" + years + "年間の総額はほぼ同額です（差額 約" + yen(diff) + "）。金額以外の条件で選んでください。";
+    } else if (buyTotal < leaseTotal) {
+      concl = "結論：この入力条件では、購入のほうが" + years + "年間で約" + yen(diff) + "安くなります（月あたり約" + yen(diff / months) + "の差）。";
+    } else {
+      concl = "結論：この入力条件では、カーリースのほうが" + years + "年間で約" + yen(diff) + "安くなります（月あたり約" + yen(diff / months) + "の差）。";
+    }
+
+    var breakEven = (buyTotal - leaseNonMonthly) / months;
+    var breakEvenText = breakEven > 0
+      ? "他の入力を固定した場合、購入と同額になるリース月額の目安は約" + yen(breakEven) + "です。"
+      : "他の入力を固定した場合、月額以外のリース費用だけで購入総額を上回るため、同額になる月額はありません。";
+
+    var rows = [
+      ["頭金", down, "初期費用・頭金", num("leaseInitial")],
+      ["ローン返済総額（月々約" + yen(loanMonthly) + "）", loanTotal, "月額の合計（" + months + "か月）", leaseMonthlyTotal],
+      ["年間維持費の合計", buyMaint, "ボーナス払いの合計", leaseBonusTotal],
+      ["終了時の売却額（差し引き）", resale === 0 ? 0 : -resale, "月額に含まれない費用の合計", leaseAnnualTotal],
+      ["", null, "終了時精算の見込み", num("leaseEnd")]
+    ];
+    var html = "<p class=\"sim-concl\">" + concl + "</p>";
+    html += "<table><tr><th>購入の内訳</th><th>金額</th><th>カーリースの内訳</th><th>金額</th></tr>";
+    rows.forEach(function(r){
+      html += "<tr><td>" + r[0] + "</td><td>" + (r[1] === null ? "" : yen(r[1])) + "</td>"
+            + "<td>" + r[2] + "</td><td>" + yen(r[3]) + "</td></tr>";
+    });
+    html += "<tr><td class=\"sim-total\">購入の期間総額</td><td class=\"sim-total\">約" + yen(buyTotal) + "</td>"
+          + "<td class=\"sim-total\">カーリースの期間総額</td><td class=\"sim-total\">約" + yen(leaseTotal) + "</td></tr>";
+    html += "<tr><td>月額換算（売却額差し引き後）</td><td>約" + yen(buyTotal / months) + "</td>"
+          + "<td>月額換算</td><td>約" + yen(leaseTotal / months) + "</td></tr>";
+    html += "</table>";
+    html += "<p>" + breakEvenText + "</p>";
+    warnings.forEach(function(w){ html += "<p class=\"sim-warn\">※" + w + "</p>"; });
+    html += "<p class=\"sim-note\">※入力値による目安です。初期値は実在の車種・プランの価格ではありません。月額に含まれる範囲をそろえ、見積もりと契約条件で確認してください。</p>";
+    document.getElementById("result").innerHTML = html;
+  }
+  ids.forEach(function(id){
+    document.getElementById(id).addEventListener("input", calc);
+    document.getElementById(id).addEventListener("change", calc);
+  });
+  calc();
+})();
+</script>
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
